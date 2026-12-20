@@ -12,6 +12,9 @@ AI calendar assistant that auto-schedules habits, tasks, and meetings around you
 **[Otter.ai](https://usefuturestack.com/tools/otter-ai)** — Freemium  
 Records and transcribes meetings with AI-generated summaries. Saves hours of manual note-taking every week.
 
+**[ReMynd](https://remyndai.com/)** — Freemium  
+macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
+
 **[Superhuman](https://usefuturestack.com/tools/superhuman)** — Paid  
 The fastest email client available. AI triage and instant replies for founders drowning in inbox volume.
 

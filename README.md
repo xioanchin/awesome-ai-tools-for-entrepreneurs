@@ -19,6 +19,7 @@ The fastest email client available. AI triage and instant replies for founders d
 Build decks, docs, and presentations from a prompt. Cuts pitch deck prep time from days to minutes.
 
 ---
+* [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ## Building and Shipping
 
